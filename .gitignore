@@ -6,3 +6,13 @@ dist/
 !.env.example
 Thumbs.db
 .DS_Store
+
+.gradle/
+.kotlin/
+.idea/
+build/
+target/
+local.properties
+*.jks
+*.keystore
+key.properties
