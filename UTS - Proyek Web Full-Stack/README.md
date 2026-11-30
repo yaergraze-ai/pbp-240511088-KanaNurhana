@@ -1,14 +1,16 @@
-# UTS — Proyek Web Full-Stack
+# UTS — Inventaris Kampus (Full-Stack)
 
-**Pertemuan:** 8  
-**Judul sesuai modul:** Proyek Web Full-Stack  
-**Status:** Belum dikerjakan  
-**Sumber:** *Modul dan Lembar Kerja Praktikum Pemrograman Berbasis Platform* (2026), halaman PDF 58.
+Kriteria modul: React ≥3 komponen, Express + MongoDB, CRUD ≥3 operasi, UI responsif. Implementasi ini memiliki create/read/update/delete memakai backend `../LKP 4B - Integrasi API dengan MongoDB Atlas`. API tidak diduplikasi agar proyek UTS menguji integrasi sesungguhnya.
 
-## Target luaran praktikum
+## Jalankan
 
-Proyek Web Full-Stack untuk UTS.
+1. Konfigurasikan `.env` di `../LKP 4B - Integrasi API dengan MongoDB Atlas` dengan MongoDB Atlas milik Anda, `npm install` dan `npm start`.
+2. Di folder ini, `npm install`, `npm run dev`.
+3. Default web `localhost:5173` → API `localhost:3000`. Jika URL berbeda, `Copy-Item .env.example .env.local` dan ubah `VITE_API_URL`.
+4. Uji tambah, tampil, edit, hapus, tampilan 375px dan 1200px. Rekam video demo maksimal 3 menit dan screenshot nyata.
 
-## Catatan
+## Komponen
 
-Folder ini sudah disiapkan mengikuti judul LKP pada modul, **tetapi belum berisi pengerjaan praktikum**. Saat tugas dikerjakan, tambahkan source code, hasil eksekusi, screenshot, dan laporan sesuai langkah kerja serta luaran yang diminta PDF.
+`ProductForm`, `ProductList`, `Summary`, dan root `App`; fetch API pada `src/api.js`. Tidak ada data dummy yang ditampilkan sebagai data server.
+
+**Catatan:** UI tanpa backend akan menampilkan pesan koneksi gagal, bukan hasil palsu.
