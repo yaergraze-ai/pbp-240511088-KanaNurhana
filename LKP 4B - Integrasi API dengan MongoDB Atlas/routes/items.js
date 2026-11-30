@@ -75,7 +75,7 @@ router.put("/:id", async (req, res) => {
   const data = validPayload(req.body, true);
   if (!data) return res.status(400).json({ sukses: false, pesan: "Data perubahan tidak valid" });
   try {
-    const item = await Item.findByIdAndUpdate(req.params.id, { $set: data }, { new: true, runValidators: true });
+    const item = await Item.findByIdAndUpdate(req.params.id, { $set: data }, { returnDocument: "after", runValidators: true });
     if (!item) return res.status(404).json({ sukses: false, pesan: "Item tidak ditemukan" });
     res.json({ sukses: true, data: item });
   } catch (error) {
