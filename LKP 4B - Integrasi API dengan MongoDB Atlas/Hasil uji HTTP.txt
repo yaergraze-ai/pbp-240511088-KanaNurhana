@@ -1,0 +1,31 @@
+Express dengan MongoDB lokal. GET kedua berdasarkan ID dijalankan setelah restart Express.
+
+GET /api/items -> HTTP 200
+{"sukses": true, "jumlah": 0, "data": []}
+
+POST /api/items -> HTTP 201
+{"sukses": true, "data": {"nama": "Keyboard praktikum", "harga": 300000, "kategori": "umum", "_id": "6b14b54f0f826e78ac6b045a", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.192Z", "__v": 0}}
+
+GET /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
+{"sukses": true, "data": {"_id": "6b14b54f0f826e78ac6b045a", "nama": "Keyboard praktikum", "harga": 300000, "kategori": "umum", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.192Z", "__v": 0}}
+
+PUT /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
+{"sukses": true, "data": {"_id": "6b14b54f0f826e78ac6b045a", "nama": "Keyboard praktikum", "harga": 250000, "kategori": "umum", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.330Z", "__v": 0}}
+
+GET /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
+{"sukses": true, "data": {"_id": "6b14b54f0f826e78ac6b045a", "nama": "Keyboard praktikum", "harga": 250000, "kategori": "umum", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.330Z", "__v": 0}}
+
+DELETE /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
+{"sukses": true, "pesan": "Item berhasil dihapus"}
+
+GET /api/items/6b14b54f0f826e78ac6b045a -> HTTP 404
+{"sukses": false, "pesan": "Item tidak ditemukan"}
+
+POST /api/items -> HTTP 400
+{"sukses": false, "pesan": "Nama dan harga wajib valid"}
+
+POST /api/items -> HTTP 400
+{"sukses": false, "pesan": "Nama dan harga wajib valid"}
+
+GET /api/items/abc -> HTTP 400
+{"sukses": false, "pesan": "ID tidak valid"}
