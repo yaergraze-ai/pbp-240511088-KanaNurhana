@@ -1,31 +1,16 @@
-Express dengan MongoDB lokal. GET kedua berdasarkan ID dijalankan setelah restart Express.
+LKP 4B. Pengujian API Express pada MongoDB Atlas
+Database pbp_240511088, koleksi items
 
-GET /api/items -> HTTP 200
-{"sukses": true, "jumlah": 0, "data": []}
+Koleksi Postman dijalankan melalui Newman pada localhost:34114.
+GET /api/items -> HTTP 200 OK
+POST /api/items -> HTTP 201 Created
+GET /api/items/6b15c1c6e7b7a6a84ffefde9 -> HTTP 200 OK
+PUT /api/items/6b15c1c6e7b7a6a84ffefde9 -> HTTP 200 OK
+DELETE /api/items/6b15c1c6e7b7a6a84ffefde9 -> HTTP 200 OK
+Sepuluh pemeriksaan lulus.
 
-POST /api/items -> HTTP 201
-{"sukses": true, "data": {"nama": "Keyboard praktikum", "harga": 300000, "kategori": "umum", "_id": "6b14b54f0f826e78ac6b045a", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.192Z", "__v": 0}}
-
-GET /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
-{"sukses": true, "data": {"_id": "6b14b54f0f826e78ac6b045a", "nama": "Keyboard praktikum", "harga": 300000, "kategori": "umum", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.192Z", "__v": 0}}
-
-PUT /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
-{"sukses": true, "data": {"_id": "6b14b54f0f826e78ac6b045a", "nama": "Keyboard praktikum", "harga": 250000, "kategori": "umum", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.330Z", "__v": 0}}
-
-GET /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
-{"sukses": true, "data": {"_id": "6b14b54f0f826e78ac6b045a", "nama": "Keyboard praktikum", "harga": 250000, "kategori": "umum", "createdAt": "2026-12-06T01:07:27.192Z", "updatedAt": "2026-12-06T01:07:27.330Z", "__v": 0}}
-
-DELETE /api/items/6b14b54f0f826e78ac6b045a -> HTTP 200
-{"sukses": true, "pesan": "Item berhasil dihapus"}
-
-GET /api/items/6b14b54f0f826e78ac6b045a -> HTTP 404
-{"sukses": false, "pesan": "Item tidak ditemukan"}
-
-POST /api/items -> HTTP 400
-{"sukses": false, "pesan": "Nama dan harga wajib valid"}
-
-POST /api/items -> HTTP 400
-{"sukses": false, "pesan": "Nama dan harga wajib valid"}
-
-GET /api/items/abc -> HTTP 400
-{"sukses": false, "pesan": "ID tidak valid"}
+Uji persistensi terpisah
+Item 6b15c1071e0a8b43dfdf6d1f dibuat dengan harga 300000 dan diperbarui menjadi 250000.
+Proses Express baru membaca ObjectId yang sama dan harga 250000 (HTTP 200).
+Data Explorer memperlihatkan dokumen sebelum penghapusan.
+DELETE HTTP 200, kemudian GET HTTP 404.
