@@ -14,3 +14,6 @@ Item 6b15c1071e0a8b43dfdf6d1f dibuat dengan harga 300000 dan diperbarui menjadi 
 Proses Express baru membaca ObjectId yang sama dan harga 250000 (HTTP 200).
 Data Explorer memperlihatkan dokumen sebelum penghapusan.
 DELETE HTTP 200, kemudian GET HTTP 404.
+
+Uji antarmuka Postman pada Atlas: GET daftar 200, POST 201, GET detail 200, PUT 200, DELETE 200.
+ObjectId 6b15c460e7b7a6a84ffefdea cocok dengan bukti Data Explorer. GET setelah DELETE: HTTP 404.

@@ -31,6 +31,6 @@ Contoh JSON untuk PUT:
 
 Mongoose menyimpan createdAt dan updatedAt pada setiap dokumen. Data tetap tersedia setelah server di-restart selama database Atlas masih aktif.
 
-Bukti pengujian tersedia di laporan, folder Screenshot, dan Hasil uji HTTP.txt. Koleksi Postman lulus lima request pada MongoDB Atlas melalui Newman. Tangkapan layar antarmuka Postman merekam uji awal dengan MongoDB lokal. Tangkapan layar Atlas memperlihatkan dokumen dari API sebelum dihapus.
+Bukti pengujian tersedia di laporan, folder Screenshot, dan Hasil uji HTTP.txt. Koleksi Postman lulus lima request pada MongoDB Atlas melalui Newman. Kelima tangkapan layar Postman merekam uji API yang terhubung ke Atlas. Tangkapan layar Atlas memperlihatkan dokumen dari API sebelum dihapus.
 
 Pesan commit: update
