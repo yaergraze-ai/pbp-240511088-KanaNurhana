@@ -1,0 +1,3 @@
+# Lkp6A — Android Kotlin / Jetpack Compose
+
+Buka folder ini lewat Android Studio (**File → Open**), Sync Gradle dengan internet, pilih emulator API ≥ 24 dan Run. Dibutuhkan Android SDK 35 dan JDK 17 untuk Gradle; jika hanya ada JDK 21, Android Studio dapat mengatur Gradle JDK bawaan. Gradle wrapper *property* tersedia, tetapi `gradle-wrapper.jar` dan skrip `gradlew` belum dapat digenerasi di lingkungan ini (Gradle tidak terpasang). Buat wrapper dengan Gradle terpasang atau salin wrapper resmi dari project baru Android Studio: `gradle wrapper --gradle-version 8.9`. Jangan menganggap APK/screenshot sudah dibuat sebelum proyek benar-benar dibuild.
