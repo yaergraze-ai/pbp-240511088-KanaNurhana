@@ -1,0 +1,19 @@
+LKP 4B. Pengujian API Express pada MongoDB Atlas
+Database pbp_240511088, koleksi items
+
+Koleksi Postman dijalankan melalui Newman pada localhost:34114.
+GET /api/items -> HTTP 200 OK
+POST /api/items -> HTTP 201 Created
+GET /api/items/6b15c1c6e7b7a6a84ffefde9 -> HTTP 200 OK
+PUT /api/items/6b15c1c6e7b7a6a84ffefde9 -> HTTP 200 OK
+DELETE /api/items/6b15c1c6e7b7a6a84ffefde9 -> HTTP 200 OK
+Sepuluh pemeriksaan lulus.
+
+Uji persistensi terpisah
+Item 6b15c1071e0a8b43dfdf6d1f dibuat dengan harga 300000 dan diperbarui menjadi 250000.
+Proses Express baru membaca ObjectId yang sama dan harga 250000 (HTTP 200).
+Data Explorer memperlihatkan dokumen sebelum penghapusan.
+DELETE HTTP 200, kemudian GET HTTP 404.
+
+Uji antarmuka Postman pada Atlas: GET daftar 200, POST 201, GET detail 200, PUT 200, DELETE 200.
+ObjectId 6b15c460e7b7a6a84ffefdea cocok dengan bukti Data Explorer. GET setelah DELETE: HTTP 404.
