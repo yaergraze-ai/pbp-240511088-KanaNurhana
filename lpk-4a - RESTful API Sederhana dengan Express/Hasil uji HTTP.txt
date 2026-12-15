@@ -1,0 +1,28 @@
+Express dengan array dalam memori
+
+GET /api/items -> HTTP 200
+{"sukses": true, "data": [{"id": 1, "nama": "Laptop", "harga": 8000000}, {"id": 2, "nama": "Mouse", "harga": 150000}]}
+
+POST /api/items -> HTTP 201
+{"sukses": true, "data": {"id": 3, "nama": "Keyboard praktikum", "harga": 300000}}
+
+GET /api/items/3 -> HTTP 200
+{"sukses": true, "data": {"id": 3, "nama": "Keyboard praktikum", "harga": 300000}}
+
+PUT /api/items/3 -> HTTP 200
+{"sukses": true, "data": {"id": 3, "nama": "Keyboard praktikum", "harga": 250000}}
+
+DELETE /api/items/3 -> HTTP 200
+{"sukses": true, "pesan": "Item berhasil dihapus"}
+
+GET /api/items/3 -> HTTP 404
+{"sukses": false, "pesan": "Item tidak ditemukan"}
+
+POST /api/items -> HTTP 400
+{"sukses": false, "pesan": "Nama dan harga wajib valid"}
+
+POST /api/items -> HTTP 400
+{"sukses": false, "pesan": "Nama dan harga wajib valid"}
+
+GET /api/items/abc -> HTTP 400
+{"sukses": false, "pesan": "ID tidak valid"}
