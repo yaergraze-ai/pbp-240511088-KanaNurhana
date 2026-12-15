@@ -1,0 +1,24 @@
+*.class
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+
+.gradle/
+.kotlin/
+.idea/
+build/
+target/
+local.properties
+*.jks
+*.keystore
+key.properties
+
+# Laporan praktikum (disimpan lokal saja)
+~$*
+*.docx
+*Laporan*.pdf
+*laporan*.pdf
