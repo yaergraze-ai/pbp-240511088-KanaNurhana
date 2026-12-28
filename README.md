@@ -34,6 +34,13 @@ Folder menggunakan kode dan judul lpk pada modul agar kode, laporan, dan screens
 | [UTS](UTS%20-%20Proyek%20Web%20Full-Stack/README.md) | Pertemuan 8 | Proyek Web Full-Stack | Aplikasi web React full-stack (terhubung ke backend lpk-4b), screenshot desktop/mobile, video demo, dan laporan Word/PDF disimpan lokal |
 | [UAS](UAS%20-%20Presentasi%20%26%20Demo%20Proyek%20Akhir/README.md) | Pertemuan 16 | Presentasi & Demo Proyek Akhir | Slide presentasi PDF dan skenario demo tersedia; menunggu pelaksanaan presentasi dan demo live |
 
+
+## Modul Pemrograman Bergerak (Flutter)
+
+| Modul | Cakupan | Proyek & Dokumentasi | Status |
+|---|---|---|---|
+| [Pemrograman Bergerak - Aplikasi Flutter Pertama (Hal 1-72)](Pemrograman%20Bergerak%20-%20Aplikasi%20Flutter%20Pertama%20%28Hal%201-72%29/README.md) | Halaman 1-72 (Tanpa Android Studio, Google Chrome) | Proyek `aplikasi_flutter_pertamaku` (7 file Dart), 27 screenshot beranotasi, dan laporan PDF lokal (42 halaman) | Selesai (`flutter test` dan `flutter build web` lulus) |
+
 ## Aturan penyimpanan
 
 - Setiap lpk mempunyai **satu folder utama** yang namanya mengikuti judul pada modul.
